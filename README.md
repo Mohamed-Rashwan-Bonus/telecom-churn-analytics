@@ -25,6 +25,8 @@ Model: Random Forest (200 trees, max depth 14) on 4,000 training rows and 1,000 
 
 Top churn drivers: bill amount, monthly charge, usage, tenure, and network downtime.
 
+![Dashboard preview](docs/screenshots/dashboard-preview.png)
+
 ## Quick Start (Windows)
 
 Double-click **`run.bat`** to install the libraries and rebuild everything. Or run the steps by hand:
